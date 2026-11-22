@@ -91,7 +91,7 @@ Write-Host "=================================="
 Write-Host "RDP CONFIGURATION COMPLETED"
 Write-Host "=================================="
 
-Write-Host "Username: $Username"
+Write-Host "Username: rdpuser1"
 Write-Host "RDP Port: 3389"
 Write-Host "Tailscale IP:"
 
